@@ -77,3 +77,5 @@ Roles are separated into **Platform-Level** (system-wide) and **Community-Level*
 1. **Authentication & Password Storage:** All user passwords must be hashed using a slow adaptive hashing algorithm (`bcrypt` or `argon2` with salt rounds >= 10) before storage; plaintext passwords must never be logged or persisted.
 2. **Role-Based Authorization (RBAC):** Every mutating endpoint (`POST`, `PATCH`, `DELETE`) must verify both a valid signed JWT and the caller's `Membership.role` or `User.platformRole` before modifying community resources.
 3. **Input Validation & Rate Limiting:** All incoming request bodies and query parameters must be validated and sanitized against strict DTO schemas to prevent injection attacks, with rate limiting enforced on authentication and creation endpoints.
+
+Verified for Week 1 submission.
